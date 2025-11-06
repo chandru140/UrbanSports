@@ -1,4 +1,5 @@
-import { motion } from "framer-motion"; // Framer Motion for smooth animation
+import { useEffect } from "react";
+import { motion } from "framer-motion"; 
 import DateSelection from "./DateSelection";
 import TimeSelection from "./TimeSelection";
 import DurationSelection from "./DurationSelection";
@@ -24,6 +25,10 @@ const Reservation = () => {
     confirmReservation,
     loading,
   } = useReservation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
 
   if (loading) return <ReservationSkeleton />;
 

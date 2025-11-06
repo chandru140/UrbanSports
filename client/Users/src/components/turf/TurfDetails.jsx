@@ -18,6 +18,7 @@ const TurfDetails = () => {
 
   useEffect(() => {
     const timer = setTimeout(() => setAnimateContent(true), 300);
+    window.scrollTo(0, 0);
     return () => clearTimeout(timer);
   }, []);
 
@@ -332,7 +333,7 @@ const TurfDetails = () => {
         </motion.div>
       </motion.div>
 
-      <style jsx>{`
+      <style >{`
         @keyframes fadeInUp {
           from {
             opacity: 0;

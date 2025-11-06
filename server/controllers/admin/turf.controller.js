@@ -41,7 +41,6 @@ export const getAllTurfs = async (req, res) => {
   }
 };
 
-
 //turf register
 export const turfRegister = async (req, res) => {
   const image = req.file.path;
@@ -70,9 +69,6 @@ export const turfRegister = async (req, res) => {
     return res.status(500).json({ success: false, message: err.message });
   }
 };
-
-
-
 
 
 //  edit turf by id
